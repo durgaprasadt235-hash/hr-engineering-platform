@@ -1,0 +1,21 @@
+[
+  "apps/api/tests/test_api.py::test_ai_exception_summary",
+  "apps/api/tests/test_api.py::test_approval_delegation",
+  "apps/api/tests/test_api.py::test_duplicate_detection_sim",
+  "apps/api/tests/test_api.py::test_health",
+  "apps/api/tests/test_api.py::test_import_quarantine_and_duplicate",
+  "apps/api/tests/test_api.py::test_incremental_watermark",
+  "apps/api/tests/test_api.py::test_lifecycle_and_invalid",
+  "apps/api/tests/test_api.py::test_mappings_and_lineage_endpoints",
+  "apps/api/tests/test_api.py::test_monitoring_counts",
+  "apps/api/tests/test_api.py::test_offboarding_scenario_e2e",
+  "apps/api/tests/test_api.py::test_onboarding_scenario_e2e",
+  "apps/api/tests/test_api.py::test_outage_retry_resume_no_duplicate",
+  "apps/api/tests/test_api.py::test_rbac_auditor_denied",
+  "apps/api/tests/test_api.py::test_rbac_employee_own_record_only",
+  "apps/api/tests/test_api.py::test_reconciliation_critical",
+  "apps/api/tests/test_api.py::test_sim_validation_structured",
+  "apps/api/tests/test_api.py::test_transfer_sync_and_recon",
+  "apps/api/tests/test_api.py::test_webhook_signature_and_idempotency",
+  "apps/api/tests/test_api.py::test_workflow_cancel_and_conditional"
+]

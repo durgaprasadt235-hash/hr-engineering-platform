@@ -1,0 +1,2 @@
+# 08 Testing
+pytest covers: lifecycle transitions, reconciliation critical path, RBAC (Auditor and Employee denials, own-record scope), webhook signature + idempotency, import quarantine + duplicates, structured validation, the four business scenarios end-to-end, outage retry/resume without duplicates, workflow cancel + conditional skip, incremental watermarks, monitoring counts, approval delegation, AI summary, mappings/lineage. Frontend production build must pass. Vercel-mode smoke: health, seed, login, Workday simulator hire.

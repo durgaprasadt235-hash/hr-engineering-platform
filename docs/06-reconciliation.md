@@ -1,0 +1,2 @@
+# 06 Reconciliation
+Rules compare Workday (employee records) against identity, payroll, enterprise_db, and internal_hr_app snapshots: terminated-with-active-access (critical), missing identity, department mismatch, manager mismatch, payroll missing. Runs are full or scoped to one employee. Approved fixes apply through the same sync path (with lineage); every decision is audited. Transfer Sync runs scoped reconciliation as its final step.

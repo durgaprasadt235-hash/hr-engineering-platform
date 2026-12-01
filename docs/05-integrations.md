@@ -1,0 +1,2 @@
+# 05 Integrations
+Simulated adapters: workday, internal_hr_app, identity, itsm, payroll, enterprise_db, notifications — always labeled SIMULATED. Each supports health/outage simulation, latency recording, field mapping (workday -> target, versioned), upsert sync with lineage, and incremental sync by watermark. Webhooks: HMAC verification, idempotency keys, outbox dispatch with retry/backoff and DLQ replay. Production: Workday REST/SOAP with OAuth 2.0 service auth; polling where events are unavailable.

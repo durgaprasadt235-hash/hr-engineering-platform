@@ -1,0 +1,2 @@
+# 03 Data Model
+Employees (effective-dated, updated_at for incremental sync), lifecycle events + tasks, workflow definitions (steps JSON) + runs + step runs, external records per simulated system, adapter states, integration events (outbox/DLQ), webhook receipts, mappings, sync watermarks, lineage, event logs, API metrics, reconciliation runs/exceptions, audit logs, import batches/quarantine. PostgreSQL in production; SQLite fallback locally. ensure_schema() adds missing columns to older local databases.

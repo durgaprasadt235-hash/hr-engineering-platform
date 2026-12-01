@@ -1,0 +1,2 @@
+# 10 Runbook
+Daily: check Monitoring (failed workflows, sync errors, delayed approvals, adapter health). Failed step: inspect run detail, fix the cause (for example recover the adapter), Retry the step. DLQ events: Replay after the target recovers. Reconciliation exceptions: approve or reject fixes; critical terminated-access exceptions first. Outage drill: Simulator tab outage toggles. Escalations: runs and approvals past SLA are flagged escalated in Monitoring and Approvals. Scenario procedures: docs/11-scenarios.md.
